@@ -47,8 +47,4 @@ The project is organized to maintain test scripts, test data, configuration file
 
 ## Project Goal
 
-The primary goal of AutoVerify is to simplify the software testing process, improve test coverage, reduce manual effort, and ensure reliable application behavior through effective testing practices.
-
-## Author
-
-Created and maintained as a software testing and automation project.
+The primary goal of AutoVerify is to simplify the software testing process, improve test coverage, reduce manual effort, and ensure reliable application behavior through effective testing pract
